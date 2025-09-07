@@ -1,5 +1,5 @@
-# Abel-Mendoza-Go-e
-Mi repositorio personal
+# Abel-Mendoza-G.
+About me
 
 Hi there! ✋ 
 Thanks for visiting my profile.
